@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antarip Saha - Portfolio</title>
+  <meta name="description" content="Portfolio of Antarip Saha — Senior Process Associate & Developer based in Kolkata." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">A<span>.</span>S</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" onclick="closeMenu()">About</a></li>
+      <li><a href="#experience" onclick="closeMenu()">Experience</a></li>
+      <li><a href="#education" onclick="closeMenu()">Education</a></li>
+      <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+      <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+      <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Get in Touch</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-badge">Based in Sonarpur, Kolkata-700150</div>
+    <h1>Hi, I'm <span class="accent">Antarip Saha</span></h1>
+    <p class="hero-sub">
+      Senior Process Associate &amp; Web Developer blending technical aptitude with
+      excellent communication and problem-solving skills.
+    </p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Get in Touch</a>
+
+      <a href="https://www.linkedin.com/in/antarip-saha99" target="_blank" rel="noreferrer" class="btn-icon" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24">
+          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+          <rect x="2" y="9" width="4" height="12"/>
+          <circle cx="4" cy="4" r="2"/>
+        </svg>
+      </a>
+
+      <a href="https://github.com/Antarip-prog" target="_blank" rel="noreferrer" class="btn-icon" aria-label="GitHub">
+        <svg viewBox="0 0 24 24">
+          <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+        </svg>
+      </a>
+
+      <a href="mailto:antarip.saha99@gmail.com" class="btn-icon" aria-label="Email">
+        <svg viewBox="0 0 24 24">
+          <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+          <polyline points="22,6 12,13 2,6"/>
+        </svg>
+      </a>
+    </div>
+    <div class="scroll-hint">
+      <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label">Introduction</div>
+      <div class="section-title">About Me</div>
+      <div class="about-grid reveal">
+        <div class="avatar-box">
+          <div class="avatar-inner">AS</div>
+        </div>
+        <div class="about-text">
+          <p>
+            My objective is to learn new things constantly and add to my knowledge to meet
+            the common objective of the organization. I am a detail-oriented team player
+            with good skills to utilize a positive approach in everything that I do.
+          </p>
+          <p>
+            With a B.Tech in Electronics &amp; Communication Engineering and 17 months of
+            professional experience at Wipro, I bring a strong blend of technical knowledge
+            and operational excellence to every role I undertake.
+          </p>
+          <div class="about-stats">
+            <div>
+              <div class="stat-num">17</div>
+              <div class="stat-label">Months at Wipro</div>
+            </div>
+            <div>
+              <div class="stat-num">8.45</div>
+              <div class="stat-label">B.Tech CGPA</div>
+            </div>
+            <div>
+              <div class="stat-num">2+</div>
+              <div class="stat-label">Projects Built</div>
+            </div>
+          </div>
+          <div class="lang-badges">
+            <span class="lang-badge">English (Fluent)</span>
+            <span class="lang-badge">Bengali (Fluent)</span>
+            <span class="lang-badge">Hindi (Fluent)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience" style="background: var(--bg-card);">
+    <div class="container">
+      <div class="section-label">Work History</div>
+      <div class="section-title">Experience</div>
+      <div class="exp-card reveal">
+        <div class="exp-header">
+          <div>
+            <div class="exp-company">Wipro Limited</div>
+            <div class="exp-role">Senior Process Associate</div>
+          </div>
+          <span class="exp-duration">March 2024 &ndash; August 2025 &middot; 17 Months</span>
+        </div>
+        <ul class="exp-list">
+          <li>Worked on <strong>Openreach</strong>, a UK-based telecom process dealing with broadband and network operations.</li>
+          <li>Managed daily tasks, ensured workflow accuracy, and created <strong>dashboards</strong> to track performance and queue status.</li>
+          <li>Handled <strong>supervisor responsibilities</strong> in manager's absence &mdash; maintained queue and monitored team progress.</li>
+          <li>Proficient in <strong>Microsoft Excel, PowerPoint, and Office applications</strong> for data analysis, reporting, and presentations.</li>
+          <li>Strengthened communication, problem-solving, and leadership skills in a fast-paced environment.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EDUCATION ── -->
+  <section id="education">
+    <div class="container">
+      <div class="section-label">Academic Background</div>
+      <div class="section-title">Education</div>
+      <div class="edu-grid reveal">
+
+        <div class="edu-card">
+          <div class="edu-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+          </div>
+          <div class="edu-degree">B.Tech &mdash; Electronics &amp; Communication Engineering</div>
+          <div class="edu-inst">Future Institute of Engineering and Management</div>
+          <div class="edu-meta">
+            <span class="edu-year">2019 &ndash; 2023</span>
+            <span class="edu-score">CGPA: 8.45</span>
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+          </div>
+          <div class="edu-degree">Higher Secondary (10+2)</div>
+          <div class="edu-inst">Central Model School</div>
+          <div class="edu-meta">
+            <span class="edu-year">2017 &ndash; 2019</span>
+            <span class="edu-score">55%</span>
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+          </div>
+          <div class="edu-degree">Secondary Exam (10th)</div>
+          <div class="edu-inst">Future Campus School</div>
+          <div class="edu-meta">
+            <span class="edu-year">Completed</span>
+            <span class="edu-score">68.4%</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills" style="background: var(--bg-card);">
+    <div class="container">
+      <div class="section-label">What I Know</div>
+      <div class="section-title">Skills</div>
+      <div class="skills-grid reveal">
+
+        <div class="skills-card">
+          <div class="skills-card-title"><span></span> Technical Skills</div>
+          <div class="tag-list">
+            <span class="tag tech">HTML</span>
+            <span class="tag tech">CSS</span>
+            <span class="tag tech">JavaScript</span>
+            <span class="tag tech">React.js</span>
+            <span class="tag tech">DSA</span>
+            <span class="tag tech">MS Excel</span>
+            <span class="tag tech">MS PowerPoint</span>
+          </div>
+        </div>
+
+        <div class="skills-card">
+          <div class="skills-card-title"><span></span> Soft Skills</div>
+          <div class="tag-list">
+            <span class="tag">Project Management</span>
+            <span class="tag">Public Relations</span>
+            <span class="tag">Teamwork</span>
+            <span class="tag">Time Management</span>
+            <span class="tag">Leadership</span>
+            <span class="tag">Effective Communication</span>
+            <span class="tag">Critical Thinking</span>
+            <span class="tag">Problem Solving</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label">What I've Built</div>
+      <div class="section-title">Projects</div>
+      <div class="projects-grid reveal">
+
+        <div class="project-card">
+          <img class="project-img" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&q=80" alt="E-Commerce Website" />
+          <div class="project-body">
+            <div class="project-title">E-Commerce Website</div>
+            <p class="project-desc">
+              A fully functional e-commerce frontend built using React.js. Features dynamic
+              product rendering, shopping cart functionality, and a responsive modern UI.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">React.js</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img class="project-img" src="https://images.unsplash.com/photo-1587145820266-a5951ee6f620?w=800&q=80" alt="Online Calculator" />
+          <div class="project-body">
+            <div class="project-title">Online Calculator</div>
+            <p class="project-desc">
+              A web-based calculator with a clean, minimal interface. Handles complex
+              arithmetic operations and state management using vanilla JavaScript.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CERTIFICATIONS ── -->
+  <section id="certifications" style="background: var(--bg-card);">
+    <div class="container">
+      <div class="section-label">Training &amp; Certificates</div>
+      <div class="section-title">Certifications</div>
+      <div class="cert-list reveal">
+
+        <div class="cert-card">
+          <div class="cert-icon">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="8" r="6"/>
+              <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/>
+            </svg>
+          </div>
+          <div>
+            <div class="cert-title">Vocational Training in Broadcasting &amp; Live Television</div>
+            <div class="cert-issuer">Doordarshan Kolkata</div>
+          </div>
+          <span class="cert-date">July 2022</span>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="8" r="6"/>
+              <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/>
+            </svg>
+          </div>
+          <div>
+            <div class="cert-title">Technical Aptitude &mdash; Python, C, Java, Machine Learning &amp; Deep Learning</div>
+            <div class="cert-issuer">Ardent Computech Pvt. Ltd.</div>
+          </div>
+          <span class="cert-date">March 2022</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid reveal">
+
+        <div>
+          <div class="section-label">Get In Touch</div>
+          <h2 class="contact-heading">Let's Work Together</h2>
+          <p class="contact-sub">
+            I'm currently open to new opportunities. Whether you have a question, a project,
+            or just want to connect &mdash; feel free to reach out!
+          </p>
+          <div style="margin-top: 24px;">
+            <div class="section-label" style="margin-bottom: 16px;">Hobbies &amp; Interests</div>
+            <div class="hobbies-wrap">
+              <span class="hobby-tag">Music</span>
+              <span class="hobby-tag">Travelling</span>
+              <span class="hobby-tag">Photography</span>
+              <span class="hobby-tag">Web Development</span>
+              <span class="hobby-tag">Football</span>
+              <span class="hobby-tag">Cricket</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-items">
+
+          <a href="mailto:antarip.saha99@gmail.com" class="contact-item">
+            <div class="contact-item-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-val">antarip.saha99@gmail.com</div>
+            </div>
+          </a>
+
+          <a href="tel:+918582866224" class="contact-item">
+            <div class="contact-item-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.45 2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.9a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-item-label">Phone</div>
+              <div class="contact-item-val">+91 8582866224</div>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/antarip-saha99" target="_blank" rel="noreferrer" class="contact-item">
+            <div class="contact-item-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-item-label">LinkedIn</div>
+              <div class="contact-item-val">linkedin.com/in/antarip-saha99</div>
+            </div>
+          </a>
+
+          <a href="https://github.com/Antarip-prog" target="_blank" rel="noreferrer" class="contact-item">
+            <div class="contact-item-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-item-label">GitHub</div>
+              <div class="contact-item-val">github.com/Antarip-prog</div>
+            </div>
+          </a>
+
+          <div class="contact-item" style="cursor: default;">
+            <div class="contact-item-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <div>
+              <div class="contact-item-label">Location</div>
+              <div class="contact-item-val">Sonarpur, Kolkata-700150</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <p>&copy; 2025 <a href="#">Antarip Saha</a>. Built with pure HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
